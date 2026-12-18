@@ -95,8 +95,8 @@
 
 ```bash
 # دریافت پروژه و ورود به پوشه:
-git clone https://github.com/AmiirPa/MyApp.git
-cd MyApp
+git clone https://github.com/AmiirPa/MyAppCfu.git
+cd MyAppCfu
 
 # ساخت نسخه رسمی و نهایی (Release):
 gradle assembleRelease
